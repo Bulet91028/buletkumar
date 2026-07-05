@@ -1,0 +1,6 @@
+{
+  "name": "Free Biodata Maker",
+  "description": "Create beautiful, professional, and traditional matrimonial and resume biodatas for free with multiple templates and instant PDF downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
